@@ -6,6 +6,7 @@ import AttendanceManagement from './AttendanceManagement'
 import TeacherStudents from './Students'
 import TeacherMaterials from './Materials'
 import Schedule from './Schedule'
+import Dashboard from './Dashboard'
 import Link from 'next/link'
 
 type TeacherTabs = 'overview' | 'attendance' | 'grades' | 'students' | 'materials' | 'schedule' | 'analytics';
@@ -295,7 +296,7 @@ const TeacherDashboardHeader = () => {
         {/* Main Content Area */}
         <main className="flex-1 p-3 bg-white sm:p-4 lg:p-6 min-h-screen">
           {activeTabs === 'attendance' && <AttendanceManagement />}
-          {activeTabs === 'overview' && <div className="text-gray-600">Dashboard Overview - Coming Soon</div>}
+          {activeTabs === 'overview' && <Dashboard />}
           {activeTabs === 'grades' && <div className="text-gray-600">Grades Management - Coming Soon</div>}
           {activeTabs === 'students' && <TeacherStudents />}
           {activeTabs === 'materials' && <TeacherMaterials />}

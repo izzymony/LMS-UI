@@ -3,7 +3,8 @@
     "allow": [
       "Bash(cat:*)",
       "Bash(netstat:*)",
-      "Bash(findstr:*)"
+      "Bash(findstr:*)",
+      "Bash(npx eslint:*)"
     ],
     "deny": [],
     "ask": []
